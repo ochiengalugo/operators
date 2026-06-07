@@ -1,8 +1,8 @@
 class Book:
-    def __init__(self, title: str, page_count: int):
+    def __init__(self, title, page_count):
         self.title = title
-        self._page_count = None  # Internal variable for property tracking
-        self.page_count = page_count  # Triggers the setter validation
+        self._page_count = None
+        self.page_count = page_count  # Routes through the setter below
 
     @property
     def page_count(self):
